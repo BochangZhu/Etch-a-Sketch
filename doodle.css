@@ -1,0 +1,16 @@
+.sketch_ctn{
+    height: 960px;
+    width: 960px;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 auto;
+    border: 2.5px dashed brown;
+    user-select: none;
+}
+
+#delimiter{
+    display: block;
+    width: 85%;
+    margin: 20px auto;
+    height: 3px;
+}
